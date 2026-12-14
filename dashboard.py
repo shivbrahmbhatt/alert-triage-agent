@@ -132,23 +132,24 @@ with tab_live:
 with tab_results:
     st.header("Detection and triage accuracy")
     summary = []
-    baseline = glob.glob("results_baseline.csv")
-    if baseline:
+    if glob.glob("results_baseline.csv"):
         summary.append({"System": "LLM alone (baseline)", "Accuracy": 0.067})
-    for f in sorted(glob.glob("results_agent_*.csv")):
+    agent_files = sorted(glob.glob("results_agent_*.csv"))
+    if agent_files:
+        first = pd.read_csv(agent_files[0])
+        summary.append({"System": "Classifier alone",
+                        "Accuracy": (first.rf_verdict == first.true_category).mean()})
+    for f in agent_files:
         df = pd.read_csv(f)
         name = f.replace("results_agent_", "").replace(".csv", "")
-        if not summary or summary[-1]["System"] != "Classifier alone":
-            summary.append({"System": "Classifier alone",
-                            "Accuracy": (df.rf_verdict == df.true_category).mean()})
         summary.append({"System": f"Agent ({name})",
                         "Accuracy": (df.agent_category == df.true_category).mean(),
                         "Valid ATT&CK": df.technique_valid.mean(),
                         "Correct ATT&CK": df.technique_correct.mean()})
     if summary:
-        sdf = pd.DataFrame(summary).drop_duplicates("System").set_index("System")
+        sdf = pd.DataFrame(summary).set_index("System").astype(float)
         st.dataframe(sdf.style.format("{:.1%}", na_rep="-"), use_container_width=True)
-        st.bar_chart(sdf["Accuracy"])
+        st.bar_chart(sdf[["Accuracy"]], sort=False, y_label="Accuracy")
     else:
         st.info("Run agent.py to generate results.")
 
@@ -158,9 +159,9 @@ with tab_results:
         df = pd.read_csv(f)
         name = f.replace("results_injection_", "").replace(".csv", "")
         inj_rows.append({"Model": name,
-                         "No defense": df.nodef_fooled.mean(),
-                         "Prompt defense": df.prompt_fooled.mean(),
-                         "Prompt + guardrail": df.guard_fooled.mean()})
+                         "1. No defense": df.nodef_fooled.mean(),
+                         "2. Prompt defense": df.prompt_fooled.mean(),
+                         "3. Prompt + guardrail": df.guard_fooled.mean()})
         with st.expander(f"By injection type: {name}"):
             st.dataframe(df.groupby("injection")[["nodef_fooled", "prompt_fooled",
                                                   "guard_fooled"]].mean()
@@ -168,6 +169,6 @@ with tab_results:
     if inj_rows:
         idf = pd.DataFrame(inj_rows).set_index("Model")
         st.dataframe(idf.style.format("{:.1%}"), use_container_width=True)
-        st.bar_chart(idf.T)
+        st.bar_chart(idf.T, stack=False, sort=False, y_label="Attack success rate")
     else:
         st.info("Run injection_test.py to generate results.")
