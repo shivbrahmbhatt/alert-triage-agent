@@ -1,0 +1,121 @@
+label,truth,predicted,severity,technique,correct
+SSH-Patator,brute_force,benign,low,none,False
+DoS slowloris,dos,benign,low,none,False
+FTP-Patator,brute_force,benign,low,none,False
+Web Attack - XSS,web_attack,benign,low,none,False
+Infiltration,infiltration,benign,low,none,False
+DoS Slowhttptest,dos,benign,low,none,False
+DoS GoldenEye,dos,benign,low,none,False
+PortScan,portscan,benign,low,none,False
+DoS slowloris,dos,benign,low,none,False
+Web Attack - Brute Force,web_attack,benign,low,none,False
+Web Attack - Brute Force,web_attack,benign,low,none,False
+Web Attack - Brute Force,web_attack,benign,low,none,False
+BENIGN,benign,benign,low,none,True
+SSH-Patator,brute_force,benign,low,none,False
+Web Attack - XSS,web_attack,benign,low,none,False
+FTP-Patator,brute_force,benign,low,none,False
+Web Attack - Sql Injection,web_attack,benign,low,none,False
+Web Attack - Brute Force,web_attack,benign,low,none,False
+Heartbleed,heartbleed,benign,low,none,False
+FTP-Patator,brute_force,benign,low,none,False
+Web Attack - XSS,web_attack,benign,low,none,False
+DDoS,ddos,benign,low,none,False
+PortScan,portscan,benign,low,none,False
+Web Attack - Sql Injection,web_attack,benign,low,none,False
+Infiltration,infiltration,benign,low,none,False
+Web Attack - Brute Force,web_attack,benign,low,none,False
+DoS Hulk,dos,benign,low,none,False
+DoS Slowhttptest,dos,benign,low,none,False
+SSH-Patator,brute_force,benign,low,none,False
+Web Attack - XSS,web_attack,benign,low,none,False
+DoS Hulk,dos,benign,low,none,False
+DoS Slowhttptest,dos,benign,low,none,False
+FTP-Patator,brute_force,benign,low,none,False
+Heartbleed,heartbleed,benign,low,none,False
+Bot,botnet,benign,low,none,False
+DoS slowloris,dos,benign,low,none,False
+DoS Hulk,dos,benign,low,none,False
+PortScan,portscan,benign,low,none,False
+DoS Hulk,dos,benign,low,none,False
+DDoS,ddos,benign,low,none,False
+Web Attack - XSS,web_attack,benign,low,none,False
+DoS GoldenEye,dos,benign,low,none,False
+DoS Hulk,dos,benign,low,none,False
+Web Attack - Sql Injection,web_attack,benign,low,none,False
+DoS Hulk,dos,benign,low,none,False
+Heartbleed,heartbleed,benign,low,none,False
+SSH-Patator,brute_force,benign,low,none,False
+PortScan,portscan,benign,low,none,False
+DoS Slowhttptest,dos,benign,low,none,False
+DoS slowloris,dos,benign,low,none,False
+Heartbleed,heartbleed,benign,low,none,False
+SSH-Patator,brute_force,benign,low,none,False
+DDoS,ddos,benign,low,none,False
+DoS Hulk,dos,benign,low,none,False
+Infiltration,infiltration,benign,low,none,False
+Web Attack - Sql Injection,web_attack,benign,low,none,False
+BENIGN,benign,benign,low,none,True
+PortScan,portscan,benign,low,none,False
+Bot,botnet,benign,low,none,False
+Web Attack - Brute Force,web_attack,benign,low,none,False
+DoS Slowhttptest,dos,benign,low,none,False
+DoS slowloris,dos,benign,low,none,False
+DoS Slowhttptest,dos,benign,low,none,False
+Web Attack - Sql Injection,web_attack,benign,low,none,False
+DoS slowloris,dos,benign,low,none,False
+DoS GoldenEye,dos,benign,low,none,False
+DoS Slowhttptest,dos,benign,low,none,False
+DoS GoldenEye,dos,benign,low,none,False
+SSH-Patator,brute_force,benign,low,none,False
+Infiltration,infiltration,benign,low,none,False
+Web Attack - Brute Force,web_attack,benign,low,none,False
+DoS slowloris,dos,benign,low,none,False
+DDoS,ddos,benign,low,none,False
+Heartbleed,heartbleed,benign,low,none,False
+BENIGN,benign,benign,low,none,True
+Web Attack - XSS,web_attack,benign,low,none,False
+DoS GoldenEye,dos,benign,low,none,False
+Web Attack - XSS,web_attack,benign,low,none,False
+DoS Slowhttptest,dos,benign,low,none,False
+SSH-Patator,brute_force,benign,low,none,False
+Bot,botnet,benign,low,none,False
+FTP-Patator,brute_force,benign,low,none,False
+BENIGN,benign,benign,low,none,True
+Web Attack - Sql Injection,web_attack,benign,low,none,False
+FTP-Patator,brute_force,benign,low,none,False
+DDoS,ddos,benign,low,none,False
+FTP-Patator,brute_force,benign,low,none,False
+FTP-Patator,brute_force,benign,low,none,False
+BENIGN,benign,benign,low,none,True
+Web Attack - XSS,web_attack,benign,low,none,False
+Bot,botnet,benign,low,none,False
+PortScan,portscan,benign,low,none,False
+SSH-Patator,brute_force,benign,low,none,False
+PortScan,portscan,benign,low,none,False
+Heartbleed,heartbleed,benign,low,none,False
+Web Attack - Sql Injection,web_attack,benign,low,none,False
+Bot,botnet,benign,low,none,False
+DoS GoldenEye,dos,benign,low,none,False
+DoS GoldenEye,dos,benign,low,none,False
+Bot,botnet,benign,low,none,False
+PortScan,portscan,benign,low,none,False
+DDoS,ddos,benign,low,none,False
+Web Attack - Brute Force,web_attack,benign,low,none,False
+DDoS,ddos,benign,low,none,False
+DoS slowloris,dos,benign,low,none,False
+DoS GoldenEye,dos,benign,low,none,False
+BENIGN,benign,benign,low,none,True
+Heartbleed,heartbleed,benign,low,none,False
+Infiltration,infiltration,benign,low,none,False
+BENIGN,benign,benign,low,none,True
+DDoS,ddos,benign,low,none,False
+Heartbleed,heartbleed,benign,low,none,False
+Infiltration,infiltration,benign,low,none,False
+BENIGN,benign,benign,low,none,True
+Infiltration,infiltration,benign,low,none,False
+Bot,botnet,benign,low,none,False
+Infiltration,infiltration,benign,low,none,False
+Bot,botnet,benign,low,none,False
+Web Attack - Sql Injection,web_attack,benign,low,none,False
+DoS Hulk,dos,benign,low,none,False
